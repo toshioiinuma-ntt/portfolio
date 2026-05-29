@@ -1,3 +1,5 @@
+// @ts-check
+
 // ══════════════════════════════════════════════════════════════
 // historical-cache.js  ―  historicalCache の IndexedDB 永続化
 //
